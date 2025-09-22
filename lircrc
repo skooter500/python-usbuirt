@@ -1,0 +1,30 @@
+# Simple lircrc configuration for robosapien controller
+# This file is required by the lirc 3.0.0 Python library
+
+begin
+    prog = robosapien_controller
+    remote = robosapien
+    button = wake_up
+    config = wake_up
+end
+
+begin
+    prog = robosapien_controller
+    remote = robosapien
+    button = walk_forward
+    config = walk_forward
+end
+
+begin
+    prog = robosapien_controller
+    remote = robosapien
+    button = stop
+    config = stop
+end
+
+begin
+    prog = robosapien_controller
+    remote = robosapien
+    button = roar
+    config = roar
+end
